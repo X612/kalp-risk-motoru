@@ -1,0 +1,90 @@
+{
+  "subgroups": [
+    {
+      "Alt Grup": "Tüm Test Kümesi",
+      "n": 848,
+      "Pozitif": 129,
+      "Gözlenen Risk (%)": 15.21,
+      "Tahmin Ort. Risk (%)": 14.88,
+      "E/O Oranı": 0.978,
+      "ROC-AUC": 0.699,
+      "%95 GA Alt": 0.656,
+      "%95 GA Üst": 0.749,
+      "PR-AUC": 0.292,
+      "Brier": 0.122,
+      "Duyarlılık": 0.62,
+      "Özgüllük": 0.672
+    },
+    {
+      "Alt Grup": "Kadın (male=0)",
+      "n": 482,
+      "Pozitif": 52,
+      "Gözlenen Risk (%)": 10.79,
+      "Tahmin Ort. Risk (%)": 12.31,
+      "E/O Oranı": 1.141,
+      "ROC-AUC": 0.68,
+      "%95 GA Alt": 0.604,
+      "%95 GA Üst": 0.748,
+      "PR-AUC": 0.197,
+      "Brier": 0.095,
+      "Duyarlılık": 0.462,
+      "Özgüllük": 0.742
+    },
+    {
+      "Alt Grup": "Erkek (male=1)",
+      "n": 366,
+      "Pozitif": 77,
+      "Gözlenen Risk (%)": 21.04,
+      "Tahmin Ort. Risk (%)": 18.26,
+      "E/O Oranı": 0.868,
+      "ROC-AUC": 0.678,
+      "%95 GA Alt": 0.613,
+      "%95 GA Üst": 0.744,
+      "PR-AUC": 0.374,
+      "Brier": 0.156,
+      "Duyarlılık": 0.727,
+      "Özgüllük": 0.567
+    },
+    {
+      "Alt Grup": "< 50 Yaş",
+      "n": 461,
+      "Pozitif": 50,
+      "Gözlenen Risk (%)": 10.85,
+      "Tahmin Ort. Risk (%)": 8.55,
+      "E/O Oranı": 0.788,
+      "ROC-AUC": 0.711,
+      "%95 GA Alt": 0.63,
+      "%95 GA Üst": 0.784,
+      "PR-AUC": 0.253,
+      "Brier": 0.092,
+      "Duyarlılık": 0.32,
+      "Özgüllük": 0.917
+    },
+    {
+      "Alt Grup": "≥ 50 Yaş",
+      "n": 387,
+      "Pozitif": 79,
+      "Gözlenen Risk (%)": 20.41,
+      "Tahmin Ort. Risk (%)": 22.42,
+      "E/O Oranı": 1.098,
+      "ROC-AUC": 0.647,
+      "%95 GA Alt": 0.578,
+      "%95 GA Üst": 0.714,
+      "PR-AUC": 0.321,
+      "Brier": 0.157,
+      "Duyarlılık": 0.81,
+      "Özgüllük": 0.344
+    }
+  ],
+  "dca_at_threshold": {
+    "threshold": 0.148,
+    "net_benefit_model": 0.046,
+    "net_benefit_treat_all": 0.0048,
+    "net_benefit_gain_over_all": 0.0412,
+    "avoided_unnecessary_referrals_per_100": 23.69
+  },
+  "dca_positive_range_pct": [
+    5.5,
+    33.5
+  ]
+}

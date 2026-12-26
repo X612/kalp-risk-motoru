@@ -1,0 +1,82 @@
+{
+  "model_name": "LogisticRegression (C=0.05, 8 çekirdek klinik değişken)",
+  "features": [
+    "male",
+    "age",
+    "cigsPerDay",
+    "BPMeds",
+    "prevalentStroke",
+    "totChol",
+    "sysBP",
+    "glucose"
+  ],
+  "threshold": 0.148,
+  "random_state": 42,
+  "cv5_roc_auc": 0.7353,
+  "rc_roc_auc": 0.7364,
+  "test_roc_auc": 0.6993,
+  "test_pr_auc": 0.2916,
+  "test_brier": 0.1216,
+  "test_brier_skill": 0.0576,
+  "default_medians": {
+    "male": 0.0,
+    "age": 49.0,
+    "cigsPerDay": 0.0,
+    "BPMeds": 0.0,
+    "prevalentStroke": 0.0,
+    "totChol": 234.0,
+    "sysBP": 128.0,
+    "glucose": 78.0
+  },
+  "smoker_cigs_median": 20.0,
+  "glucose_median_non_diabetic": 78.0,
+  "glucose_median_diabetic": 147.5,
+  "scaler_mean": {
+    "male": 0.428656,
+    "age": 49.663915,
+    "cigsPerDay": 9.094634,
+    "BPMeds": 0.028302,
+    "prevalentStroke": 0.006486,
+    "totChol": 236.670106,
+    "sysBP": 132.439858,
+    "glucose": 81.670401
+  },
+  "scaler_scale": {
+    "male": 0.494884,
+    "age": 8.571716,
+    "cigsPerDay": 11.929191,
+    "BPMeds": 0.165834,
+    "prevalentStroke": 0.080273,
+    "totChol": 43.953502,
+    "sysBP": 22.032912,
+    "glucose": 23.06633
+  },
+  "lr_coef": {
+    "male": 0.221631,
+    "age": 0.546488,
+    "cigsPerDay": 0.24125,
+    "BPMeds": 0.072881,
+    "prevalentStroke": 0.094716,
+    "totChol": 0.103189,
+    "sysBP": 0.350194,
+    "glucose": 0.178507
+  },
+  "lr_intercept": -1.973821,
+  "shap_bg_scaled_mean": {
+    "male": -0.0,
+    "age": 0.0,
+    "cigsPerDay": 0.0,
+    "BPMeds": 0.0,
+    "prevalentStroke": -0.0,
+    "totChol": 0.0,
+    "sysBP": 0.0,
+    "glucose": -0.0
+  },
+  "dca_at_threshold": {
+    "threshold": 0.148,
+    "net_benefit_model": 0.046,
+    "net_benefit_treat_all": 0.0048,
+    "net_benefit_gain_over_all": 0.0412,
+    "avoided_unnecessary_referrals_per_100": 23.69
+  }
+}

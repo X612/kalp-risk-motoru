@@ -1,0 +1,11 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.tmp
+*.docx
+*.pdf
+*.mp4
+AGENTS.md
+update_report_docx.py
